@@ -1,0 +1,396 @@
+{
+  "serverName": "EastCoast Trenches RP",
+  "description": "EastCoast Trenches RP Loading Screen!",
+  "discordUrl": "https://discord.gg/UEsxNKNQQE",
+  "tebexUrl": "Your Url Here",
+
+  "discordCard": {
+    "title": "EastCoast Trenches RP",
+    "description": "EastCoast Trenches RP Discord Server!",
+    "url": "https://discord.gg/UEsxNKNQQE"
+  },
+
+  "team": [
+    {
+      "name": "BanksTooTact",
+      "role": "Founder",
+      "avatar": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/banks.jpg"
+    },
+        {
+      "name": "KrashOutManny",
+      "role": "Staff",
+      "avatar": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/manny.jpg"
+    },
+        {
+      "name": "JoeMomma",
+      "role": "Staff",
+      "avatar": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/rich.jpg"
+    }
+  ],
+
+  "rules": [
+    "No RDM / VDM: Killing players without roleplay context or ramming them with cars is prohibited.",
+    "No Metagaming: Do not use outside info (like Discord streams) to gain an advantage in character.",
+    "Not Valuing Life (NVL): You must fear for your life. Comply if you are unarmed and held at gunpoint.",
+    "No Combat Logging: Do not log out to escape NYPD pursuits, arrests, medical care, or shootouts.",
+    "No Hate Speech: Racism, discrimination, or offensive symbols against any religion, ethnicity, race, or LGBTQ+ citizens are strictly banned."
+  ],
+
+  "gallery": [
+    "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/server.jpg"
+
+  ],
+
+  "music": [
+
+        {
+      "title": "Shake It",
+      "artist": "Kay Flock x Cardi B, Dougie B & Bory300",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/SHAKEIT_KAYFLOCK.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/KayFlock-ShakeItfeat.CardiBDougieBBory300(OfficialVideo)-KayFlock(1080p).mp4"
+    },
+
+        {
+      "title": "PSA",
+      "artist": "Kay Flock",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/psa.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/KayFlock-PSA(OfficialVideo)-KayFlock(1080p).mp4"
+    },
+
+        {
+      "title": "BROTHERLY LOVE",
+      "artist": "DOUGIE B x KAY FLOCK x B LOVEE",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/brotherlylove.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/DOUGIEBxKAYFLOCKxBLOVEE-BROTHERLYLOVE(SHOTBYkaiyahnapri)-KayFlock(1080p).mp4"
+    },
+
+        {
+      "title": "Is Ya Ready",
+      "artist": "Kay Flock",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/KAYFLOCK_ISYAREADY.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/KayFlock-IsYaReady(shotbyKLOVizionz)-KayFlock(1080p).mp4"
+    },
+
+        {
+      "title": "GEEKED",
+      "artist": "CHII WVTTZ X CBLU X SET DA TREND X DOUGIE B",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/geeked.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/CHIIWVTTZXCBLUXSETDATRENDXDOUGIEB-GEEKED(Reupload)-ToastShotgun(1080p).mp4"
+    },
+
+        {
+      "title": "Forever On That",
+      "artist": "Dougie B",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/foreveronthat.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/DougieB-ForeverOnThat(shotbyKLOVizionz)-KayFlock(1080p).mp4"
+    },
+
+        {
+      "title": "PSA",
+      "artist": "Dougie B",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/dougieb_psa.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/DougieB-PSADoomsdayFreestyle-DOOMSDAY(1080p).mp4"
+    },
+
+        {
+      "title": "BLU BOP",
+      "artist": "C Blu",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/BLUBOP.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/CBlu-BLUBOP(OfficialVideo)-CBlu(1080p).mp4"
+    },
+
+        {
+      "title": "Blu Bop Pt 2",
+      "artist": "C Blu",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/BLUBOP2.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/CBlu-BluBopPt2(OfficialVideo)-CBlu(1080p).mp4"
+    },
+
+       {
+      "title": "No Ozone",
+      "artist": "C Blu x Set Da Trend",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/no_ozone.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/CBluxSetDaTrend-NoOzone(shotbyKLOVizionz)-CBlu(1080p).mp4"
+    },
+
+        {
+      "title": "No Ozone Pt 2",
+      "artist": "C Blu x Set Da Trend",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/no_ozonept2.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/CBluxSetDaTrend-NoOzonePt2(ShotByKLOVizionz)(MusicVideo)-CBlu(1080p).mp4"
+    },
+
+
+       {
+      "title": "How You Every O Shot",
+      "artist": "CJ Goon x Sha Ek x 30",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/howyoueveryoshot.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/CJGoonxShaEkx30HowYouEveryOShotOfficialDeletedVideo2021-KELIK(720p).mp4"
+    },
+
+       {
+      "title": "D&D",
+      "artist": "Sha EK x Blockwork",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/dd.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/ShaEKFeat.Blockwork-DD(OfficialMusicVideo)-ShaEk(1080p).mp4"
+    },
+
+       {
+      "title": "FourSevK/G.O.M.D Pt.2",
+      "artist": "Sha Ek",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/FOURSEVK.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/ShaEk-FourSevKG.O.M.DPt.2(OfficialVideo)-ShaEk(1080p).mp4"
+    },
+
+       {
+      "title": "Get Back",
+      "artist": "Sha Ek x Pj Glizzy",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/GETBACK_SHAEK.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/ShaEkxPjGlizzy-GetBack(OfficialVideo)-ShaEk(1080p).mp4"
+    },
+
+       {
+      "title": "300FLOCKA SHOT",
+      "artist": "Yus Gz x Nesty Floxks x Sha Gz",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/300FLOCKASHOT.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/YusGzxNestyFloxksxShaGz-300FLOCKASHOT(OfficialVideo)BananzaRemixfaceofbx-YUSGZ(1080p).mp4"
+    },
+
+           {
+      "title": "DEAD LOCS",
+      "artist": "Yus Gz",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/DEADLOCS.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/YusGz-DEADLOCS(OfficialVideo)(shotbyWONTON)faceofbxmacarenaremix-YUSGZ(1080p).mp4"
+    },
+
+           {
+      "title": "I Am What I Am",
+      "artist": "Fivio Foreign x King Von",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/iamwhtiam.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/KingVonft.FivioForeign-IAmWhatIAm(OfficialVideo).mp4"
+    },
+
+       {
+      "title": "Big Drip",
+      "artist": "Fivio Foreign",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/Fivio_Foreign_-_Big_Drip.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/FIVIOFOREIGN-BIGDRIP(OFFICIALVIDEO).mp4"
+    },
+
+        {
+      "title": "Rolando (Caught In The Rain)",
+      "artist": "DUSTY LOCANE",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/sddefault.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/DUSTYLOCANE-Rolando(CaughtInTheRain)(OfficialVideo)-DUSTYLOCANE(1080p).mp4"
+    },
+
+        {
+      "title": "ROLLIN N CONTROLLIN FREESTYLE",
+      "artist": "DUSTY LOCANE",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/rollincontrollin.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/DUSTYLOCANE-ROLLINNCONTROLLINFREESTYLE(OfficialVideo)-DUSTYLOCANE(1080p).mp4"
+    },
+
+        {
+      "title": "Forrest Gump",
+      "artist": "Krimelife Ca$$ x ABG Neal",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/maxresdefault.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/KrimelifeCaxABGNeal-ForrestGump(OfficialMusicVideo)-NoJumper(1080p).mp4"
+    },
+
+    {
+      "title": "Posted",
+      "artist": "KrimeLife Ca$$ x ABG Neal",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/posted.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/KrimeLifeCaxABGNealPosted(WSHHExclusive-OfficialMusicVideo)-WORLDSTARHIPHOP(1080p).mp4"
+    },
+
+    {
+      "title": "AP",
+      "artist": "Pop Smoke",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/ap.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/PopSmoke-AP(OfficialMusicVideo)-POPSMOKE(1080p).mp4"
+    },
+
+    {
+      "title": "Dior",
+      "artist": "Pop Smoke",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/dior.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/POPSMOKE-DIOR(OFFICIALVIDEO)-POPSMOKE(1080p).mp4"
+    },
+
+
+       {
+      "title": "CHRISTOPHER WALKING",
+      "artist": "Pop Smoke",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/ChristopherWalking.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/POPSMOKE-CHRISTOPHERWALKING(OFFICIALVIDEO).mp4"
+    },
+
+
+       {
+      "title": "WELCOME TO THE PARTY",
+      "artist": "Pop Smoke",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/welcometotheparty.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/POPSMOKE-WELCOMETOTHEPARTYSHOTBYGoddyGoddy.mp4"
+    },
+
+
+       {
+      "title": "Zoo York",
+      "artist": "Lil Tjay x Fivio Foreign & Pop Smoke",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/zooyork.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/LilTjay-ZooYork(feat.FivioForeignPopSmoke)OfficialVideo.mp4"
+    },
+
+       {
+      "title": "WAR",
+      "artist": "POP SMOKE x Lil Tjay",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/WarPopSmoke.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/POPSMOKE-WARFT.LILTJAY(OFFICIALVIDEO).mp4"
+    },
+
+       {
+      "title": "Rosa",
+      "artist": "Sha Gz",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/rosa.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/ShaGz-Rosa(ProdbyYjayBeats)(ShotbyCpdFilms)(MusicVideo).mp4"
+    },
+
+       {
+      "title": "New Opp",
+      "artist": "Sha Gz",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/NEWOPP.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/ShaGz-NewOpp(OfficialVideo).mp4"
+    },
+
+    {
+      "title": "Talk Facts",
+      "artist": "Dthang x Bando x T dot",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/dthang_talkfacts.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/DthangxBandoxTdot-TalkFacts(OfficialMusicVideo)-Tdot2Oppy(1080p).mp4"
+    },
+
+       {
+      "title": "ME VS ME",
+      "artist": "DThang",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/mevsme.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/Dthang-MEVSME(OfficialMusicVideo).mp4"
+    },
+
+       {
+      "title": "Love DThang",
+      "artist": "DThang",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/lovedthang.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/DThangGz_LoveDThang(officialmusicvideo).mp4"
+    },
+
+       {
+      "title": "Wedgie Man",
+      "artist": "DThang x Nesty Floxks",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/dthang.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/DthangftNestyFloxks-wedgieman(OfficialMusicVideo)(Deleted).mp4"
+    },
+
+       {
+      "title": "Gzz Bop",
+      "artist": "DThang",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/dthang_gzzbop.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/DThang-GzBopofficialvideobeatboxRemix.mp4"
+    },
+
+    {
+      "title": "The DThang Freestyle",
+      "artist": "DThang",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/dthang_freestyle.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/TheDThangFreestyle(PROD.EMRLD)-OnTheRadarRadio(1080p).mp4"
+    },
+
+    {
+      "title": "Stomp Stomp",
+      "artist": "Kyle Richh, Jenn Carter, TaTa & Dee Billz",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/stompstomp.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/41KyleRichhJennCarterTaTaDeeBillz-StompStomp(OfficialMusicVideo)-KyleRichh(1080p).mp4"
+    },
+
+    {
+      "title": "41 Bop",
+      "artist": "Kyle Richh x TaTa x Jenn Carter x Dee Billz x Jay Gelatox  Miah Kenzo x Nesty Floxks",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/41bop.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/KyleRichh-41BopRemix(feat.TaTaJennCarterDeeBillzJayGelatoMiahKenzoNestyFloxks)-NYCDemonz(888p).mp4"
+    },
+
+    {
+      "title": "Wrecking Ball",
+      "artist": "Mula Gzz",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/mulagzz.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/MulaGzz-WreckingBall(ProdbyIVxSynonym)(ShotbyKLOVizionz)-RapsHustles(1080p).mp4"
+    },
+
+    {
+      "title": "Sniper Gang Freestyle",
+      "artist": "22Gz",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/22gz_snipergang.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/22GzSniperGangFreestyle(WSHHExclusive-OfficialMusicVideo)-WORLDSTARHIPHOP(1080p).mp4"
+    },
+
+    {
+      "title": "Suburban Pt. 2",
+      "artist": "22Gz",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/22gz_suburban.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/22Gz-SuburbanPt.2OfficialMusicVideo-22Gz(1080p).mp4"
+    },
+
+    {
+      "title": "Blixky Gang Freestyle",
+      "artist": "22Gz",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/blixky.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/22Gz-BlixkyGangFreestyleOfficialMusicVideo-22Gz(1080p).mp4"
+    },
+
+    {
+      "title": "Deep End Freestyle",
+      "artist": "Sleepy Hallow x Fousheé",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/deepend.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/SleepyHallowft.Foushe-DeepEndFreestyle(OfficialVideoRelease)-SleepyHallow(1080p).mp4"
+    },
+
+
+    {
+      "title": "Tip Toe",
+      "artist": "Sleepy Hallow x Sheff G",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/tiptoe.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/SleepyHallowxSheffG-TipToe(OfficialVideoRelease)-ProducedbyGreatJohn-SleepyHallow(1080p).mp4"
+    },
+
+    {
+      "title": "No Suburban, Pt.2",
+      "artist": "Sheff G",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/sheffg_nosuburban.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/SheffG-NoSuburbanPt.2(OfficialVideoRelease)-SheffG(1080p).mp4"
+    },
+
+   {
+      "title": "OOOUUU",
+      "artist": "Young M.A",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/Ooouuu_-_Young_M.A.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/YoungM.AOOOUUU(OfficialVideo).mp4"
+    },
+
+    {
+      "title": "BIG",
+      "artist": "Young M.A",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/BIG_YOUNGMA.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/YoungM.ABIG(OfficialMusicVideo).mp4"
+    },
+
+    {
+      "title": "Walk",
+      "artist": "Young M.A",
+      "cover": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/walk.jpg",
+      "src": "https://r2.fivemanage.com/CIRFDh7crc006bgWELwMN/YoungM.A-Walk(OfficialVideo).mp4"
+    }
+
+
+  ]
+}
